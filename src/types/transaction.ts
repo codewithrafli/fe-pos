@@ -1,4 +1,5 @@
 import type { Customer } from "./customer"
+import type { Product } from "./product"
 
 export interface TransactionItem {
     id: number
@@ -20,4 +21,9 @@ export interface Transaction {
     created_at: string
     customer?: Customer | null
     items?: TransactionItem[]
+}
+
+export interface CartItem {
+    product: Product
+    quantity: number
 }
